@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Shadow Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+  <div class="controls">
+    <h2>Controls</h2>
+    <label>Horizontal:
+         <input type="range" id="h" min="-100" max="100" value="10">
+        </label>
+    <label>
+        Vertical: <input type="range" id="v" min="-100" max="100" value="10">
+    </label>
+    <label>
+        Blur: <input type="range" id="blur" min="0" max="100" value="20">
+    </label>
+    <label>
+        Spread: <input type="range" id="spread" min="0" max="50" value="5">
+    </label>
+    <label>
+        Color: <input type="color" id="color" value="#000000">
+    </label>
+    <label>
+        Scale: <input type="range" id="scale" min="0.5" max="2" step="0.1" value="1">
+    </label>
+  </div>
+
+
+
+
+  <div class="output">
+    <div class="preview" id="box"></div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="code" id="cssCode">box-shadow: 10px 10px 20px 5px #000000;
+transform: translate(10px, 10px) scale(1);</div>
+    <button class="copy-btn" onclick="copyCode()">Copy CSS</button>
+  </div>
+
+   <!-- navigator.clipboard.writeText(cssCode.textContent); -->
+
+<script src="app.js"></script>
+</body>
+</html>
